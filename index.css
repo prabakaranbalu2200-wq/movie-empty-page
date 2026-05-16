@@ -1,0 +1,29 @@
+*,
+h1,
+h2,
+li,
+ul,
+p{
+    margin: 0px;
+    padding: 0px;
+}
+.movie-container{
+  background-color: black;
+  height: 110vh;
+  padding:40px;
+  padding-right: 45px;
+}
+.list{
+  list-style-type: none;
+  color:white;
+  padding-left: 30px;
+}
+.icon{
+  color: white;
+  margin-left: 40px;
+}
+.paragraph{
+  color: white;
+  text-align: center;
+  margin-top: 20px;
+}
